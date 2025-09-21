@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "566112619857",
+    "firebase_url": "https://chat-app-acb2a-default-rtdb.firebaseio.com",
+    "project_id": "chat-app-acb2a",
+    "storage_bucket": "chat-app-acb2a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566112619857:android:892e56472ffd6bab5b9770",
+        "android_client_info": {
+          "package_name": "com.chat.rtncircle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVV3Ee_ldxtrt-AY97daA0Dc04E-vLozc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
